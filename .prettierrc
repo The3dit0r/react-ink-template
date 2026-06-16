@@ -1,0 +1,9 @@
+{
+  "tabWidth": 2,
+  "endOfLine": "lf",
+  "arrowParens": "always",
+  "printWidth": 96,
+  "semi": true,
+  "jsxSingleQuote": false,
+  "singleQuote": false
+}

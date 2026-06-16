@@ -1,0 +1,47 @@
+{
+  "name": "react-ink-template",
+  "version": "1.0.0",
+  "description": "A TypeScript template for building responsive React Ink command-line apps.",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "The3dit0r"
+  },
+  "main": "./dist/main.js",
+  "type": "module",
+  "exports": {
+    "types": "./dist/main.d.ts",
+    "default": "./dist/main.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "dev": "tsc --watch",
+    "start": "cls && node ."
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "ink-text-input": "^6.0.0",
+    "type-fest": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/react": "^18.3.2",
+    "eslint-plugin-react": "^7.34.1",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "ink": "^5.0.0",
+    "prettier": "^3.2.5",
+    "react": "^18.3.1",
+    "tsc-alias": "^1.8.17",
+    "typescript": "^5.4.5"
+  },
+  "peerDependencies": {
+    "ink": ">=5",
+    "react": ">=18"
+  }
+}
