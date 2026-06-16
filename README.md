@@ -53,12 +53,7 @@ src/
   main.tsx                   Ink render entry point
 ```
 
-Build output is written to `build/`.
-
-```ts
-import { useAppContext } from "@/app/context.js";
-import useStdoutDimensions from "@/hooks/use-stdout-dimensions.js";
-```
+Build output is written to `dist/`.
 
 The `.js` extension is intentional. With TypeScript `moduleResolution: "node16"` and ESM output, source imports should use the extension that will exist after compilation.
 
