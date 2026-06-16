@@ -9,7 +9,6 @@ The project is intentionally minimal: it includes a responsive root layout, a pa
 - React 18 + Ink 5
 - TypeScript with strict compiler settings
 - ESM output for modern Node.js
-- `@/*` path alias for imports from `src`
 - `tsc-alias` rewrite step so compiled JavaScript runs in Node
 - Responsive terminal dimensions via `src/hooks/use-stdout-dimensions.ts`
 - Example `AppProvider` and `useAppContext` pattern
@@ -55,10 +54,6 @@ src/
 ```
 
 Build output is written to `build/`.
-
-## Path Alias
-
-Imports from `@/*` point to `src/*`.
 
 ```ts
 import { useAppContext } from "@/app/context.js";
